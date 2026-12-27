@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0",
+  "shots": [
+    {
+      "id": "s01",
+      "beat_ids": ["b01"],
+      "place": "dark_void",
+      "time_of_day": "void",
+      "duration_sec": 4.8,
+      "camera": {
+        "type": "mcu",
+        "location": [0.22, -2.42, 1.48],
+        "target": [0.06, 0.0, 1.40],
+        "lens_mm": 45.0,
+        "move": {
+          "kind": "push_in",
+          "end_location": [0.16, -2.02, 1.46],
+          "end_target": [0.06, 0.0, 1.42]
+        },
+        "dof_enabled": true,
+        "fstop": 2.8
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [-0.26, 0.0, 0.0],
+          "rotation_z_deg": 10.0,
+          "look_at": [0.32, -0.30, 1.48],
+          "expression": "curious",
+          "expression_keyframes": [
+            { "t": 0.65, "expression": "shock" }
+          ],
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 1.0 },
+            { "type": "blink", "times": [1.0] }
+          ]
+        }
+      ],
+      "props": [
+        { "type": "bell_hero", "position": [0.32, -0.30, 1.46], "scale": 0.92, "swing_deg": 20.0, "color": "#F2B84B" },
+        { "type": "lie_ripple", "position": [0.32, -0.30, 1.46], "scale": 0.9, "trigger_sec": 2.9, "color": "#FFE08A" }
+      ],
+      "notes": "Opening hook: floating brass bell swings and ripples right on the word 'rang'."
+    },
+    {
+      "id": "s02",
+      "beat_ids": ["b02"],
+      "place": "bedroom",
+      "time_of_day": "morning",
+      "duration_sec": 3.4,
+      "camera": {
+        "type": "mcu",
+        "location": [0.42, -2.05, 1.46],
+        "target": [0.0, 0.0, 1.38],
+        "lens_mm": 46.0,
+        "move": { "kind": "static" },
+        "dof_enabled": true,
+        "fstop": 3.2
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [0.0, 0.0, 0.0],
+          "rotation_z_deg": -6.0,
+          "look_at": "camera",
+          "expression": "happy",
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 1.1 },
+            { "type": "blink", "times": [1.4] },
+            { "type": "hold_prop", "hand": "R", "prop": "bell_pendant", "pose": "raised", "start": 0.0, "end": 1.0 }
+          ]
+        }
+      ],
+      "props": [],
+      "notes": "Warm morning perk: smiling hero raises tiny brass bell slightly off-center."
+    },
+    {
+      "id": "s03",
+      "beat_ids": ["b03"],
+      "place": "classroom",
+      "time_of_day": "day",
+      "duration_sec": 4.4,
+      "camera": {
+        "type": "two_shot",
+        "location": [0.0, -3.15, 1.48],
+        "target": [0.0, 0.0, 1.25],
+        "lens_mm": 38.0,
+        "move": { "kind": "static" },
+        "dof_enabled": false
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [-0.58, 0.0, 0.0],
+          "rotation_z_deg": 52.0,
+          "look_at": "maya",
+          "expression": "smirk",
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 0.9 },
+            { "type": "blink", "times": [2.4] }
+          ]
+        },
+        {
+          "id": "maya",
+          "position": [0.62, 0.0, 0.0],
+          "rotation_z_deg": -52.0,
+          "look_at": "you",
+          "expression": "worried",
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 1.0 },
+            { "type": "wave", "hand": "R", "start": 0.1, "end": 0.85 },
+            { "type": "hold_prop", "hand": "L", "prop": "notebook", "pose": "chest", "start": 0.0, "end": 1.0 }
+          ]
+        }
+      ],
+      "props": [
+        { "type": "lie_ripple", "position": [0.35, -0.25, 1.55], "scale": 0.85, "trigger_sec": 1.9, "color": "#F5CB5C" }
+      ],
+      "notes": "180-degree axis established: hero left looking right (+52), Maya right looking left (-52)."
+    },
+    {
+      "id": "s04",
+      "beat_ids": ["b04"],
+      "place": "city_street",
+      "time_of_day": "day",
+      "duration_sec": 4.0,
+      "camera": {
+        "type": "ms",
+        "location": [0.28, -3.25, 1.40],
+        "target": [0.0, 0.0, 1.15],
+        "lens_mm": 36.0,
+        "move": {
+          "kind": "pan",
+          "end_location": [-0.12, -3.15, 1.40],
+          "end_target": [0.05, 0.0, 1.18]
+        },
+        "dof_enabled": false
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [-0.85, 0.0, 0.0],
+          "rotation_z_deg": 18.0,
+          "look_at": "camera",
+          "expression": "happy",
+          "actions": [
+            { "type": "walk", "start": 0.0, "end": 0.9, "from": [-0.75, 0.0, 0.0], "to": [0.25, -0.15, 0.0], "steps": 4 },
+            { "type": "hold_prop", "hand": "R", "prop": "coffee_mug", "pose": "chest", "start": 0.0, "end": 1.0 }
+          ]
+        }
+      ],
+      "props": [],
+      "notes": "QA fixed: pulled camera back from -2.2m to -3.25m & widened lens to 36mm so hair tuft has clean headroom."
+    },
+    {
+      "id": "s05",
+      "beat_ids": ["b05"],
+      "place": "kitchen",
+      "time_of_day": "golden_hour",
+      "duration_sec": 4.2,
+      "camera": {
+        "type": "mcu",
+        "location": [-0.30, -2.35, 1.48],
+        "target": [0.0, 0.0, 1.38],
+        "lens_mm": 45.0,
+        "move": {
+          "kind": "push_in",
+          "end_location": [-0.20, -2.00, 1.46],
+          "end_target": [0.0, 0.0, 1.38]
+        },
+        "dof_enabled": true,
+        "fstop": 2.8
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [0.0, -0.25, 0.0],
+          "rotation_z_deg": 8.0,
+          "look_at": [0.0, -0.65, 1.05],
+          "expression": "worried",
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 0.8 },
+            { "type": "blink", "times": [1.6] },
+            { "type": "sad_slump", "start": 0.25, "end": 1.0, "intensity": 0.45 }
+          ]
+        }
+      ],
+      "props": [],
+      "notes": "Golden hour mood shift as the novelty fades."
+    },
+    {
+      "id": "s06",
+      "beat_ids": ["b06"],
+      "place": "city_street",
+      "time_of_day": "evening",
+      "duration_sec": 3.4,
+      "camera": {
+        "type": "two_shot",
+        "location": [-0.15, -2.95, 1.46],
+        "target": [0.10, 0.0, 1.28],
+        "lens_mm": 40.0,
+        "move": { "kind": "static" },
+        "dof_enabled": false
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [-0.62, 0.0, 0.0],
+          "rotation_z_deg": 56.0,
+          "look_at": "maya",
+          "expression": "curious",
+          "expression_keyframes": [
+            { "t": 0.72, "expression": "worried" }
+          ],
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 0.9 }
+          ]
+        },
+        {
+          "id": "maya",
+          "position": [0.58, 0.0, 0.0],
+          "rotation_z_deg": -56.0,
+          "look_at": "you",
+          "expression": "happy",
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 1.0 },
+            { "type": "lip_sync", "beat_id": "b06" },
+            { "type": "blink", "times": [1.1] }
+          ]
+        }
+      ],
+      "props": [
+        { "type": "lie_ripple", "position": [0.58, -0.25, 1.56], "scale": 0.85, "trigger_sec": 2.0, "color": "#FF9E64" }
+      ],
+      "notes": "QA fixed: preserved 180-degree axis (hero left +56, Maya right -56) matching s03."
+    },
+    {
+      "id": "s07",
+      "beat_ids": ["b07"],
+      "place": "city_street",
+      "time_of_day": "evening",
+      "duration_sec": 4.2,
+      "camera": {
+        "type": "cu",
+        "location": [0.18, -1.62, 1.48],
+        "target": [0.0, 0.0, 1.44],
+        "lens_mm": 55.0,
+        "move": { "kind": "handheld_subtle", "amplitude": 0.014 },
+        "dof_enabled": true,
+        "fstop": 2.8
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [0.0, 0.0, 0.0],
+          "rotation_z_deg": 4.0,
+          "look_at": "camera",
+          "expression": "shock",
+          "actions": [
+            { "type": "shock", "start": 0.35, "end": 0.95 }
+          ]
+        }
+      ],
+      "props": [
+        { "type": "lie_ripple", "position": [0.0, 0.25, 1.50], "scale": 1.15, "trigger_sec": 1.5, "color": "#FF6B6B" }
+      ],
+      "notes": "Emotional crack: sharp crimson-orange ripple behind shocked hero."
+    },
+    {
+      "id": "s08",
+      "beat_ids": ["b08"],
+      "place": "park_bench",
+      "time_of_day": "evening",
+      "duration_sec": 4.6,
+      "camera": {
+        "type": "two_shot",
+        "location": [0.0, -3.25, 1.32],
+        "target": [0.0, 0.35, 1.02],
+        "lens_mm": 38.0,
+        "move": { "kind": "static" },
+        "dof_enabled": false
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [-0.46, 0.36, 0.0],
+          "rotation_z_deg": 24.0,
+          "look_at": "mom",
+          "expression": "worried",
+          "actions": [
+            { "type": "sit", "seat_height": 0.45 },
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 0.85 }
+          ]
+        },
+        {
+          "id": "mom",
+          "position": [0.46, 0.36, 0.0],
+          "rotation_z_deg": -24.0,
+          "look_at": "you",
+          "expression": "neutral",
+          "actions": [
+            { "type": "sit", "seat_height": 0.45 },
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 0.85 },
+            { "type": "blink", "times": [1.8] }
+          ]
+        }
+      ],
+      "props": [],
+      "notes": "Quiet park bench establishing shot; both characters seated flush on seat_height 0.45."
+    },
+    {
+      "id": "s09",
+      "beat_ids": ["b09"],
+      "place": "park_bench",
+      "time_of_day": "evening",
+      "duration_sec": 4.8,
+      "camera": {
+        "type": "cu",
+        "location": [0.16, -1.78, 1.24],
+        "target": [0.46, 0.36, 1.15],
+        "lens_mm": 50.0,
+        "move": {
+          "kind": "push_in",
+          "end_location": [0.20, -1.52, 1.22],
+          "end_target": [0.46, 0.36, 1.15]
+        },
+        "dof_enabled": true,
+        "fstop": 2.4
+      },
+      "characters": [
+        {
+          "id": "mom",
+          "position": [0.46, 0.36, 0.0],
+          "rotation_z_deg": -18.0,
+          "look_at": "camera",
+          "expression": "happy",
+          "expression_keyframes": [
+            { "t": 0.72, "expression": "worried" }
+          ],
+          "actions": [
+            { "type": "sit", "seat_height": 0.45 },
+            { "type": "lip_sync", "beat_id": "b09" },
+            { "type": "hold_prop", "hand": "L", "prop": "coffee_mug", "pose": "chest", "start": 0.0, "end": 1.0 }
+          ]
+        }
+      ],
+      "props": [
+        { "type": "lie_ripple", "position": [0.46, 0.10, 1.25], "scale": 0.95, "trigger_sec": 3.0, "color": "#FF6464" }
+      ],
+      "notes": "QA fixed: moved Mom's coffee mug to chest-level left hand so her mouth lip-sync reads cleanly."
+    },
+    {
+      "id": "s10",
+      "beat_ids": ["b10"],
+      "place": "park_bench",
+      "time_of_day": "night",
+      "duration_sec": 4.2,
+      "camera": {
+        "type": "cu",
+        "location": [-0.30, -1.68, 1.18],
+        "target": [-0.46, 0.36, 1.08],
+        "lens_mm": 52.0,
+        "move": { "kind": "static" },
+        "dof_enabled": true,
+        "fstop": 2.8
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [-0.46, 0.36, 0.0],
+          "rotation_z_deg": 14.0,
+          "look_at": [-0.25, -0.35, 0.78],
+          "expression": "sad",
+          "actions": [
+            { "type": "sit", "seat_height": 0.45 },
+            { "type": "sad_slump", "start": 0.0, "end": 1.0, "intensity": 0.85 },
+            { "type": "blink", "times": [1.5] }
+          ]
+        }
+      ],
+      "props": [],
+      "notes": "Quiet devastation under blue night lamp."
+    },
+    {
+      "id": "s11",
+      "beat_ids": ["b11"],
+      "place": "bedroom",
+      "time_of_day": "night",
+      "duration_sec": 3.8,
+      "camera": {
+        "type": "mcu",
+        "location": [0.22, -1.95, 1.46],
+        "target": [0.0, 0.0, 1.40],
+        "lens_mm": 50.0,
+        "move": {
+          "kind": "push_in",
+          "end_location": [0.14, -1.62, 1.45],
+          "end_target": [0.0, 0.0, 1.42]
+        },
+        "dof_enabled": true,
+        "fstop": 2.8
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [0.0, 0.0, 0.0],
+          "rotation_z_deg": 0.0,
+          "look_at": "camera",
+          "expression": "sad",
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 0.7 },
+            { "type": "lip_sync", "beat_id": "b11" }
+          ]
+        }
+      ],
+      "props": [
+        { "type": "lie_ripple", "position": [0.0, -0.18, 1.18], "scale": 0.85, "trigger_sec": 1.7, "color": "#FF6B6B" }
+      ],
+      "notes": "Mirror twist: hero whispers 'I'm fine too' — and the bell rings on their own chest."
+    },
+    {
+      "id": "s12",
+      "beat_ids": ["b12"],
+      "place": "dark_void",
+      "time_of_day": "void",
+      "duration_sec": 5.2,
+      "camera": {
+        "type": "ws",
+        "location": [0.0, -2.55, 1.38],
+        "target": [0.0, 0.0, 1.15],
+        "lens_mm": 35.0,
+        "move": {
+          "kind": "pull_out",
+          "end_location": [0.0, -4.45, 1.95],
+          "end_target": [0.0, 0.0, 1.05]
+        },
+        "dof_enabled": false
+      },
+      "characters": [
+        {
+          "id": "you",
+          "position": [0.0, 0.0, 0.0],
+          "rotation_z_deg": 0.0,
+          "look_at": "camera",
+          "expression": "sad",
+          "actions": [
+            { "type": "idle_breathe", "start": 0.0, "end": 1.0, "intensity": 0.65 },
+            { "type": "sad_slump", "start": 0.0, "end": 1.0, "intensity": 0.55 }
+          ]
+        }
+      ],
+      "props": [
+        { "type": "lie_ripple", "position": [0.0, 0.0, 1.25], "scale": 1.2, "trigger_sec": 2.4, "color": "#F2B84B" }
+      ],
+      "notes": "Final pull-out into dark void with golden floor rings and warm rim separation."
+    }
+  ]
+}

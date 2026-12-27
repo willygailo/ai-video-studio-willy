@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0",
+  "title": "The Lie Bell",
+  "target_duration_sec": 60.0,
+  "hook_type": "second_person_what_if",
+  "beats": [
+    {
+      "id": "b01",
+      "shot_id": "s01",
+      "act": "hook",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "What if every time someone lied to you, a tiny brass bell rang?",
+      "line_i18n": {
+        "es": "¿Y si cada vez que alguien te mintiera, sonara una pequeña campana de latón?"
+      },
+      "emotion": "curious",
+      "camera_note": "ECU/MCU on floating brass bell swinging in dark_void, push in gently.",
+      "pause_after_sec": 0.45,
+      "sfx": [
+        { "id": "bell_chime", "offset_sec": 2.9, "gain_db": -2.0 }
+      ]
+    },
+    {
+      "id": "b02",
+      "shot_id": "s02",
+      "act": "benefit",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "At first, it feels like a superpower.",
+      "line_i18n": {
+        "es": "Al principio, se siente como un superpoder."
+      },
+      "emotion": "happy",
+      "camera_note": "Warm morning bedroom MCU, hero smiling at the bell.",
+      "pause_after_sec": 0.30,
+      "sfx": [
+        { "id": "pop", "offset_sec": 0.05, "gain_db": -9.0 }
+      ]
+    },
+    {
+      "id": "b03",
+      "shot_id": "s03",
+      "act": "benefit",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "You catch every fake excuse before the sentence even finishes.",
+      "line_i18n": {
+        "es": "Descubres cada excusa falsa antes de que termine la frase."
+      },
+      "emotion": "smirk",
+      "camera_note": "Classroom two-shot keeping 180-degree axis; Maya waves nervously.",
+      "pause_after_sec": 0.35,
+      "sfx": [
+        { "id": "bell_double", "offset_sec": 1.9, "gain_db": -4.0 }
+      ]
+    },
+    {
+      "id": "b04",
+      "shot_id": "s04",
+      "act": "benefit",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "Better deals. Honest friends. No more guessing.",
+      "line_i18n": {
+        "es": "Mejores tratos. Amigos sinceros. Sin más dudas."
+      },
+      "emotion": "happy",
+      "camera_note": "City street medium shot, hero walking confidently with room above hair.",
+      "pause_after_sec": 0.35,
+      "sfx": [
+        { "id": "whoosh", "offset_sec": 0.0, "gain_db": -10.0 },
+        { "id": "bell_chime", "offset_sec": 1.5, "gain_db": -5.0 }
+      ]
+    },
+    {
+      "id": "b05",
+      "shot_id": "s05",
+      "act": "escalation",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "Until you realize how many lies are just kindness.",
+      "line_i18n": {
+        "es": "Hasta que notas cuántas mentiras son solo amabilidad."
+      },
+      "emotion": "worried",
+      "camera_note": "Golden hour kitchen MCU push-in as hero stares down at coffee mug.",
+      "pause_after_sec": 0.45,
+      "sfx": [
+        { "id": "room_tone", "offset_sec": 0.0, "gain_db": -16.0 }
+      ]
+    },
+    {
+      "id": "b06",
+      "shot_id": "s06",
+      "act": "escalation",
+      "speaker": "maya",
+      "character_on_camera": "maya",
+      "line": "No, seriously, I love your haircut!",
+      "line_i18n": {
+        "es": "¡No, en serio, me encanta tu corte de pelo!"
+      },
+      "emotion": "happy",
+      "camera_note": "Evening street two-shot, Maya on right looking left toward hero with lip-sync.",
+      "pause_after_sec": 0.40,
+      "sfx": [
+        { "id": "bell_chime", "offset_sec": 2.0, "gain_db": -2.5 }
+      ]
+    },
+    {
+      "id": "b07",
+      "shot_id": "s07",
+      "act": "escalation",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "One ring hurts a little. Ten rings empty the room.",
+      "line_i18n": {
+        "es": "Un timbre duele un poco. Diez timbres vacían la sala."
+      },
+      "emotion": "shock",
+      "camera_note": "Close-up handheld subtle tension with ripple ring expanding behind.",
+      "pause_after_sec": 0.50,
+      "sfx": [
+        { "id": "bell_double", "offset_sec": 1.6, "gain_db": -2.0 },
+        { "id": "soft_thud", "offset_sec": 2.6, "gain_db": -6.0 }
+      ]
+    },
+    {
+      "id": "b08",
+      "shot_id": "s08",
+      "act": "turn",
+      "speaker": "narrator",
+      "character_on_camera": "mom",
+      "line": "Then one evening, you ask your mom how she's really doing.",
+      "line_i18n": {
+        "es": "Entonces una tarde, le preguntas a tu mamá cómo está de verdad."
+      },
+      "emotion": "worried",
+      "camera_note": "Evening park bench two-shot; both seated properly at seat_height 0.45.",
+      "pause_after_sec": 0.40,
+      "sfx": [
+        { "id": "footsteps", "offset_sec": 0.0, "gain_db": -12.0 }
+      ]
+    },
+    {
+      "id": "b09",
+      "shot_id": "s09",
+      "act": "turn",
+      "speaker": "mom",
+      "character_on_camera": "mom",
+      "line": "I'm completely fine, sweetheart. Don't worry about me.",
+      "line_i18n": {
+        "es": "Estoy completamente bien, cariño. No te preocupes por mí."
+      },
+      "emotion": "worried",
+      "camera_note": "Close-up on Mom with warm smile hiding worry; mug lowered off-mouth.",
+      "pause_after_sec": 0.85,
+      "sfx": [
+        { "id": "bell_cracked", "offset_sec": 3.0, "gain_db": -1.5 }
+      ]
+    },
+    {
+      "id": "b10",
+      "shot_id": "s10",
+      "act": "turn",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "It's the loudest ring you've ever heard.",
+      "line_i18n": {
+        "es": "Es el sonido más fuerte que has escuchado jamás."
+      },
+      "emotion": "sad",
+      "camera_note": "Night park bench CU static hold; hero slumps gently as heartbreak chord swells.",
+      "pause_after_sec": 0.70,
+      "sfx": [
+        { "id": "heartbreak_chord", "offset_sec": 0.1, "gain_db": -3.0 }
+      ]
+    },
+    {
+      "id": "b11",
+      "shot_id": "s11",
+      "act": "mirror_ending",
+      "speaker": "you",
+      "character_on_camera": "you",
+      "line": "It's okay. I'm fine too.",
+      "line_i18n": {
+        "es": "Está bien. Yo también estoy bien."
+      },
+      "emotion": "sad",
+      "camera_note": "Night bedroom MCU slow push-in, direct eye contact with camera.",
+      "pause_after_sec": 0.65,
+      "sfx": [
+        { "id": "bell_cracked", "offset_sec": 1.65, "gain_db": -2.0 }
+      ]
+    },
+    {
+      "id": "b12",
+      "shot_id": "s12",
+      "act": "mirror_ending",
+      "speaker": "narrator",
+      "character_on_camera": "you",
+      "line": "And for the first time, the bell rings for you.",
+      "line_i18n": {
+        "es": "Y por primera vez, la campana suena por ti."
+      },
+      "emotion": "sad",
+      "camera_note": "Dark void wide pull-out as glowing ripple expands around hero alone.",
+      "pause_after_sec": 1.25,
+      "sfx": [
+        { "id": "bell_chime", "offset_sec": 2.4, "gain_db": -4.0 },
+        { "id": "heartbreak_chord", "offset_sec": 2.6, "gain_db": -6.0 }
+      ]
+    }
+  ]
+}

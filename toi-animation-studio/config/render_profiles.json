@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "aspect_ratios": {
+    "16:9": {
+      "width": 1920,
+      "height": 1080,
+      "label": "Widescreen (YouTube / Desktop)"
+    },
+    "9:16": {
+      "width": 1080,
+      "height": 1920,
+      "label": "Vertical (Shorts / Reels / TikTok)"
+    },
+    "1:1": {
+      "width": 1080,
+      "height": 1080,
+      "label": "Square"
+    }
+  },
+  "profiles": {
+    "preview": {
+      "label": "Fast Preview Contact Sheet",
+      "description": "Low-resolution fast renders for checking framing, poses, clipping, sightlines, and lighting before full rendering.",
+      "resolution_scale": 0.3333,
+      "fps": 12,
+      "samples": 8,
+      "use_raytracing": false,
+      "use_dof": false,
+      "shadow_resolution_scale": 0.5,
+      "freestyle_thickness_scale": 0.65,
+      "file_format": "PNG",
+      "color_mode": "RGB",
+      "compression": 15,
+      "default_mode": "stills",
+      "still_fractions": [0.15, 0.5, 0.85],
+      "ffmpeg_crf": 26,
+      "ffmpeg_preset": "veryfast"
+    },
+    "draft": {
+      "label": "Timing & Motion Draft",
+      "description": "Half-resolution full 24fps motion check for pacing, lip-sync, and camera moves.",
+      "resolution_scale": 0.5,
+      "fps": 24,
+      "samples": 16,
+      "use_raytracing": false,
+      "use_dof": true,
+      "shadow_resolution_scale": 0.75,
+      "freestyle_thickness_scale": 0.75,
+      "file_format": "PNG",
+      "color_mode": "RGB",
+      "compression": 15,
+      "default_mode": "sequence",
+      "still_fractions": [0.5],
+      "ffmpeg_crf": 22,
+      "ffmpeg_preset": "fast"
+    },
+    "final": {
+      "label": "Production Final (1080p 24fps)",
+      "description": "Full-resolution crisp 24fps PNG sequence ready for FFmpeg H.264/AAC final delivery.",
+      "resolution_scale": 1.0,
+      "fps": 24,
+      "samples": 32,
+      "use_raytracing": false,
+      "use_dof": true,
+      "shadow_resolution_scale": 1.0,
+      "freestyle_thickness_scale": 1.0,
+      "file_format": "PNG",
+      "color_mode": "RGB",
+      "compression": 15,
+      "default_mode": "sequence",
+      "still_fractions": [0.5],
+      "ffmpeg_crf": 18,
+      "ffmpeg_preset": "medium"
+    }
+  }
+}

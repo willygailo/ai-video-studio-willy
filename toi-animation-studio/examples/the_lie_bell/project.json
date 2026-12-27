@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "project_id": "the_lie_bell",
+  "title": "The Lie Bell",
+  "logline": "What if every time someone lied to you, a tiny brass bell rang?",
+  "style": "3d_stylized",
+  "aspect_ratio": "16:9",
+  "fps": 24,
+  "render_profile": "preview",
+  "languages": ["en", "es"],
+  "default_language": "en",
+  "state": {
+    "current_step": 7,
+    "steps": {
+      "1_brief": {
+        "status": "approved",
+        "notes": "60-second emotional second-person 'What If...' story with a mirror twist.",
+        "updated_at": "2026-12-27T10:00:00+00:00"
+      },
+      "2_style_and_format": {
+        "status": "approved",
+        "notes": "Locked to 3d_stylized soft clay look, 16:9 widescreen, 24fps.",
+        "updated_at": "2026-12-27T10:02:00+00:00"
+      },
+      "3_script": {
+        "status": "approved",
+        "notes": "12 beats, ~133 spoken words + intentional SFX silence pauses (~60s).",
+        "updated_at": "2026-12-27T10:08:00+00:00"
+      },
+      "4_cast_and_places": {
+        "status": "approved",
+        "notes": "3 original characters (you, maya, mom) across 6 modular places.",
+        "updated_at": "2026-12-27T10:12:00+00:00"
+      },
+      "5_voice_and_sfx": {
+        "status": "done",
+        "notes": "Generated starter procedural SFX + ambient pad + voice timing tracks.",
+        "updated_at": "2026-12-27T10:16:00+00:00"
+      },
+      "6_storyboard_and_previews": {
+        "status": "done",
+        "notes": "All 12 shots storyboarded obeying 180-degree rule and eye-line lock.",
+        "updated_at": "2026-12-27T10:22:00+00:00"
+      },
+      "7_contact_sheet_review": {
+        "status": "approved",
+        "notes": "Fixed s04 camera crop, s06 eye-line reversal, s09 mug occlusion, and s12 void rim light.",
+        "updated_at": "2026-12-27T10:30:00+00:00"
+      },
+      "8_final_render_and_assemble": {
+        "status": "pending",
+        "notes": "Ready for --profile final --mode sequence && assemble_video.py.",
+        "updated_at": null
+      }
+    },
+    "revisions": [
+      {
+        "at": "2026-12-27T10:25:00+00:00",
+        "step": "7_contact_sheet_review",
+        "status": "needs_fix",
+        "note": "s04 clipped hero hair tuft; s06 had crossed eye-line; s09 prop blocked mouth during lip-sync."
+      },
+      {
+        "at": "2026-12-27T10:30:00+00:00",
+        "step": "7_contact_sheet_review",
+        "status": "approved",
+        "note": "Re-rendered s04/s06/s09/s12; contact sheet verified clean."
+      }
+    ]
+  },
+  "paths": {
+    "characters": "characters.json",
+    "script": "script.json",
+    "storyboard": "storyboard.json",
+    "timings": "audio/timings.json",
+    "sfx_dir": "audio/sfx",
+    "voice_dir": "audio/voice",
+    "renders_dir": "renders",
+    "contact_sheet": "renders/contact_sheet.png",
+    "output_dir": "output"
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "ambient_track": "audio/music/ambient_bed.wav",
+    "ambient_volume_db": -22.0,
+    "sfx_volume_db": -5.0,
+    "voice_volume_db": 0.0
+  },
+  "created_at": "2026-12-27T10:00:00+00:00",
+  "updated_at": "2026-12-27T10:30:00+00:00"
+}

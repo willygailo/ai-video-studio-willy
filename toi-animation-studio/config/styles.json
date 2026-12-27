@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "default_style": "3d_stylized",
+  "styles": {
+    "3d_stylized": {
+      "label": "3D Stylized Soft Clay / Vinyl",
+      "description": "Warm matte-vinyl stylized characters with gentle subsurface scattering, rounded silhouettes, soft cinematic three-point lighting, subtle depth of field, and zero ink outlines.",
+      "view_transform": "AgX",
+      "view_transform_fallbacks": ["Filmic", "Standard"],
+      "look": "Medium High Contrast",
+      "exposure": 0.15,
+      "gamma": 1.0,
+      "material": {
+        "mode": "principled_clay",
+        "skin_roughness": 0.58,
+        "skin_subsurface_weight": 0.18,
+        "skin_subsurface_scale": 0.015,
+        "skin_specular_ior": 0.35,
+        "cloth_roughness": 0.82,
+        "cloth_sheen_weight": 0.35,
+        "hair_roughness": 0.52,
+        "hair_specular_ior": 0.42,
+        "eye_roughness": 0.08,
+        "eye_coat_weight": 0.8,
+        "env_roughness": 0.78,
+        "metal_roughness": 0.24,
+        "bevel_subsurf_levels": 1
+      },
+      "outlines": {
+        "enabled": false,
+        "method": "none"
+      },
+      "lighting": {
+        "rig": "warm_cinematic_3pt",
+        "key_energy": 145.0,
+        "key_color": [1.0, 0.91, 0.78],
+        "key_size": 1.6,
+        "fill_energy": 48.0,
+        "fill_color": [0.74, 0.85, 1.0],
+        "fill_size": 2.4,
+        "rim_energy": 115.0,
+        "rim_color": [1.0, 0.82, 0.58],
+        "rim_size": 1.1,
+        "use_soft_shadows": true,
+        "world_strength": 0.42
+      },
+      "camera_defaults": {
+        "dof_enabled": true,
+        "fstop": 3.2
+      },
+      "times_of_day": {
+        "morning": {
+          "world_color": [0.46, 0.56, 0.74],
+          "world_strength": 0.52,
+          "key_color": [1.0, 0.93, 0.82],
+          "key_mult": 1.12,
+          "fill_color": [0.72, 0.84, 1.0],
+          "rim_color": [1.0, 0.90, 0.72]
+        },
+        "day": {
+          "world_color": [0.42, 0.58, 0.82],
+          "world_strength": 0.56,
+          "key_color": [1.0, 0.96, 0.90],
+          "key_mult": 1.2,
+          "fill_color": [0.75, 0.87, 1.0],
+          "rim_color": [1.0, 0.95, 0.85]
+        },
+        "golden_hour": {
+          "world_color": [0.48, 0.34, 0.42],
+          "world_strength": 0.44,
+          "key_color": [1.0, 0.72, 0.42],
+          "key_mult": 1.25,
+          "fill_color": [0.62, 0.68, 0.96],
+          "rim_color": [1.0, 0.62, 0.32]
+        },
+        "evening": {
+          "world_color": [0.16, 0.19, 0.34],
+          "world_strength": 0.30,
+          "key_color": [1.0, 0.80, 0.56],
+          "key_mult": 0.92,
+          "fill_color": [0.44, 0.56, 0.88],
+          "rim_color": [0.95, 0.70, 0.45]
+        },
+        "night": {
+          "world_color": [0.05, 0.08, 0.18],
+          "world_strength": 0.22,
+          "key_color": [0.68, 0.80, 1.0],
+          "key_mult": 0.78,
+          "fill_color": [0.22, 0.32, 0.60],
+          "rim_color": [0.98, 0.76, 0.48]
+        },
+        "void": {
+          "world_color": [0.02, 0.02, 0.04],
+          "world_strength": 0.14,
+          "key_color": [1.0, 0.92, 0.78],
+          "key_mult": 1.05,
+          "fill_color": [0.35, 0.45, 0.78],
+          "rim_color": [1.0, 0.78, 0.36]
+        }
+      }
+    },
+    "2d_drawn": {
+      "label": "2D Drawn Cel / Ink Outline",
+      "description": "Flat stepped toon shading with exact palette fidelity, graphic shadow shapes, crisp dark Freestyle ink outlines (with optional Grease Pencil Line Art), and minimal depth-of-field blur.",
+      "view_transform": "Standard",
+      "view_transform_fallbacks": ["Standard"],
+      "look": "None",
+      "exposure": 0.0,
+      "gamma": 1.0,
+      "material": {
+        "mode": "flat_toon",
+        "shadow_band_pos": 0.34,
+        "mid_band_pos": 0.68,
+        "shadow_tint": [0.62, 0.60, 0.74],
+        "highlight_boost": 1.08,
+        "specular_enabled": false,
+        "bevel_subsurf_levels": 1
+      },
+      "outlines": {
+        "enabled": true,
+        "method": "freestyle",
+        "optional_grease_pencil_lineart": false,
+        "color": [0.07, 0.06, 0.09],
+        "thickness": 2.4,
+        "crease_angle_deg": 134.0,
+        "use_silhouette": true,
+        "use_contour": true,
+        "use_crease": true,
+        "use_border": false
+      },
+      "lighting": {
+        "rig": "graphic_cel_2pt",
+        "key_energy": 180.0,
+        "key_color": [1.0, 0.98, 0.94],
+        "key_size": 0.25,
+        "fill_energy": 32.0,
+        "fill_color": [0.82, 0.88, 1.0],
+        "fill_size": 3.0,
+        "rim_energy": 70.0,
+        "rim_color": [1.0, 0.95, 0.85],
+        "rim_size": 0.4,
+        "use_soft_shadows": false,
+        "world_strength": 0.28
+      },
+      "camera_defaults": {
+        "dof_enabled": false,
+        "fstop": 8.0
+      },
+      "times_of_day": {
+        "morning": {
+          "world_color": [0.76, 0.85, 0.96],
+          "world_strength": 0.42,
+          "key_color": [1.0, 0.96, 0.88],
+          "key_mult": 1.05,
+          "fill_color": [0.80, 0.88, 1.0],
+          "rim_color": [1.0, 0.92, 0.78]
+        },
+        "day": {
+          "world_color": [0.68, 0.84, 0.98],
+          "world_strength": 0.45,
+          "key_color": [1.0, 0.99, 0.96],
+          "key_mult": 1.1,
+          "fill_color": [0.82, 0.90, 1.0],
+          "rim_color": [1.0, 0.98, 0.92]
+        },
+        "golden_hour": {
+          "world_color": [0.92, 0.72, 0.56],
+          "world_strength": 0.36,
+          "key_color": [1.0, 0.80, 0.56],
+          "key_mult": 1.12,
+          "fill_color": [0.74, 0.72, 0.94],
+          "rim_color": [1.0, 0.74, 0.44]
+        },
+        "evening": {
+          "world_color": [0.24, 0.28, 0.46],
+          "world_strength": 0.26,
+          "key_color": [1.0, 0.84, 0.62],
+          "key_mult": 0.92,
+          "fill_color": [0.54, 0.62, 0.88],
+          "rim_color": [1.0, 0.78, 0.52]
+        },
+        "night": {
+          "world_color": [0.08, 0.12, 0.26],
+          "world_strength": 0.20,
+          "key_color": [0.72, 0.84, 1.0],
+          "key_mult": 0.85,
+          "fill_color": [0.28, 0.38, 0.68],
+          "rim_color": [0.98, 0.82, 0.54]
+        },
+        "void": {
+          "world_color": [0.04, 0.04, 0.07],
+          "world_strength": 0.12,
+          "key_color": [1.0, 0.95, 0.84],
+          "key_mult": 1.0,
+          "fill_color": [0.38, 0.44, 0.72],
+          "rim_color": [1.0, 0.80, 0.42]
+        }
+      }
+    }
+  }
+}
